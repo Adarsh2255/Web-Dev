@@ -1,0 +1,8 @@
+cd ~/Web-Dev
+git branch
+git checkout main
+ls
+README.md
+app.java
+index.js
+git remote set-url origin https://github.com/Adarsh2255/Web-Dev.git
